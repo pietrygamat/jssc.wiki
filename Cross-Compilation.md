@@ -1,6 +1,6 @@
 # Configuring a cross-compilation build environment
 ## Github Action
-The native binaries for all architectures included in JSSC package are built publicly on Github using [this Action](https://github.com/java-native/jssc/actions/workflows/cross-compile.yml) and merged into git. This keeps them in sync with one another and with project version. The action is available to repository forks, so when contributing to the project you can always execute it on one of your branches, and after a few minutes it creates a branch (`<selected_branch_name>-precompiled-natives`) in your repository with all the binaries committed. 
+The native binaries for all architectures included in JSSC package are built publicly on Github using [this Action](https://github.com/java-native/jssc/actions/workflows/cross-compile.yml) and merged into git. This keeps them in sync with one another and with project version. The action is available to repository forks, so when contributing to the project you can always execute it on one of your branches, and after a few minutes it creates a branch (`<selected_branch_name>-precompiled-natives`) in your repository with all the binaries committed. A release runs the same action itself and commits the binaries to the release branch, see [[Publishing a Release]].
 
 As a general contribution rule, the native binaries should _not_ be included in PRs, and instead built using Github and merged by the project maintainers.
 
